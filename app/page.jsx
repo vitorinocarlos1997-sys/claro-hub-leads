@@ -251,7 +251,8 @@ function PlanCard({ plano }) {
       <h3>{plano.nome}</h3>
       <strong>{plano.velocidade}</strong>
       <div className="price-box"><small>A partir de</small><b>{plano.preco}</b><em>/mes</em></div>
-      <div className="tags">{plano.tags.map((tag) => <b key={tag}>{tag}</b>)}</div>
+      {/* Aqui foi adicionado um espaço (marginBottom: 36px) para o botão não sobrepor as tags */}
+      <div className="tags" style={{ marginBottom: "36px" }}>{plano.tags.map((tag) => <b key={tag}>{tag}</b>)}</div>
       <a href="#consulta">Consultar <ChevronRight size={16} /></a>
     </article>
   );
