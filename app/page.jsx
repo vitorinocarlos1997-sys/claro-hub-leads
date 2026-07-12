@@ -134,7 +134,7 @@ export default function ClaroTechLeads() {
     <main>
       <header className="topbar">
         <a className="brand" href="#inicio">
-          <span className="brand-mark">c</span>
+          <img src="/IMG-20260603-WA0058.jpg" className="brand-mark" alt="Consultor" style={{ objectFit: "cover" }} />
           <span><strong>Claro Hub</strong><small>Consulta inteligente</small></span>
         </a>
         <nav>
