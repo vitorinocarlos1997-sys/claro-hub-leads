@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Claro Fibra | Consulta de Cobertura</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-mark">c</span>
+        <span>
+          <strong>Claro Fibra</strong>
+          <small>Atendimento consultivo</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegacao principal">
+        <a href="#planos">Planos</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#como-funciona">Como funciona</a>
+      </nav>
+
+      <a class="nav-cta" href="#cobertura">Consultar CEP</a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Internet, TV e celular em poucos passos</p>
+          <h1>Confira a disponibilidade Claro no seu endereco</h1>
+          <p class="hero-text">
+            Informe seus dados e receba atendimento direto no WhatsApp para validar cobertura,
+            melhores planos e condicoes para sua regiao.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#cobertura">Consultar cobertura</a>
+            <a class="button ghost" href="#planos">Ver opcoes</a>
+          </div>
+
+          <div class="trust-row" aria-label="Diferenciais">
+            <span>Resposta rapida</span>
+            <span>Atendimento por WhatsApp</span>
+            <span>Consulta por CEP</span>
+          </div>
+        </div>
+
+        <div class="signal-card" aria-label="Resumo visual de conexao">
+          <div class="signal-header">
+            <span>Status de cobertura</span>
+            <strong id="signalStatus">Aguardando CEP</strong>
+          </div>
+          <div class="coverage-orbit">
+            <span class="ring ring-one"></span>
+            <span class="ring ring-two"></span>
+            <span class="ring ring-three"></span>
+            <div class="router">
+              <span></span>
+            </div>
+          </div>
+          <div class="signal-metrics">
+            <div>
+              <strong>750 Mb</strong>
+              <span>fibra residencial</span>
+            </div>
+            <div>
+              <strong>5G</strong>
+              <span>opcoes moveis</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="planos" class="plans-section">
+        <div class="section-heading">
+          <p class="eyebrow">Opcoes em destaque</p>
+          <h2>Planos para diferentes perfis de uso</h2>
+        </div>
+
+        <div class="plan-grid">
+          <article class="plan-card">
+            <span class="plan-badge">Casa conectada</span>
+            <h3>Internet Fibra</h3>
+            <p>Para streaming, home office, estudos e jogos online com estabilidade.</p>
+            <strong>Planos sob consulta</strong>
+          </article>
+          <article class="plan-card featured">
+            <span class="plan-badge">Mais procurado</span>
+            <h3>Combo completo</h3>
+            <p>Combine internet, TV e celular em uma proposta unica para sua rotina.</p>
+            <strong>Atendimento personalizado</strong>
+          </article>
+          <article class="plan-card">
+            <span class="plan-badge">Mobilidade</span>
+            <h3>Celular e 5G</h3>
+            <p>Pacotes moveis para quem precisa de internet tambem fora de casa.</p>
+            <strong>Consulte disponibilidade</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="cobertura" class="form-section">
+        <div class="form-copy">
+          <p class="eyebrow">Consulta de interesse</p>
+          <h2>Preencha os dados para falar no WhatsApp</h2>
+          <p>
+            O envio abre uma conversa com o consultor contendo todas as informacoes do lead.
+            A validacao real de cabeamento pelo site da Claro pode entrar na proxima etapa.
+          </p>
+
+          <div class="steps">
+            <div><span>1</span>Cliente informa dados</div>
+            <div><span>2</span>Sistema monta mensagem</div>
+            <div><span>3</span>Consultor recebe no WhatsApp</div>
+          </div>
+        </div>
+
+        <form class="lead-form" id="leadForm">
+          <div class="form-header">
+            <h3>Dados para atendimento</h3>
+            <span>Seguro e rapido</span>
+          </div>
+
+          <label>
+            Nome completo
+            <input id="nome" name="nome" type="text" placeholder="Ex.: Ana Souza" required />
+          </label>
+
+          <div class="field-row">
+            <label>
+              WhatsApp
+              <input id="telefone" name="telefone" type="tel" placeholder="(11) 99999-9999" required />
+            </label>
+            <label>
+              CEP
+              <input id="cep" name="cep" type="text" inputmode="numeric" placeholder="00000-000" required />
+            </label>
+          </div>
+
+          <label>
+            Endereco
+            <input id="endereco" name="endereco" type="text" placeholder="Rua, numero, bairro, cidade" />
+          </label>
+
+          <div class="field-row">
+            <label>
+              Produto de interesse
+              <select id="produto" name="produto">
+                <option>Internet fibra</option>
+                <option>Combo internet + TV</option>
+                <option>Celular / 5G</option>
+                <option>Quero comparar opcoes</option>
+              </select>
+            </label>
+            <label>
+              Melhor horario
+              <select id="horario" name="horario">
+                <option>Manha</option>
+                <option>Tarde</option>
+                <option>Noite</option>
+                <option>Qualquer horario</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Observacao
+            <textarea id="observacao" name="observacao" rows="3" placeholder="Ex.: ja sou cliente, quero mudar plano, preciso de instalacao rapida..."></textarea>
+          </label>
+
+          <div class="coverage-preview" id="coveragePreview">
+            <span class="dot"></span>
+            <p>Digite o CEP para preparar a consulta.</p>
+          </div>
+
+          <button class="button primary submit" type="submit">Enviar interesse no WhatsApp</button>
+
+          <p class="fine-print">
+            Prototipo de captacao. A disponibilidade final depende de validacao no sistema oficial da operadora.
+          </p>
+        </form>
+      </section>
+
+      <section id="como-funciona" class="workflow-section">
+        <div class="section-heading">
+          <p class="eyebrow">Proxima etapa</p>
+          <h2>Preparado para evoluir para consulta real de cabeamento</h2>
+        </div>
+
+        <div class="workflow-grid">
+          <article>
+            <span>01</span>
+            <h3>Captura do lead</h3>
+            <p>O cliente informa os dados e o consultor recebe tudo padronizado.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Consulta por CEP</h3>
+            <p>Integramos a validacao de cobertura quando o fluxo tecnico estiver definido.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Historico de interessados</h3>
+            <p>Depois podemos salvar os leads em planilha, banco de dados ou painel interno.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Atendimento consultivo para interessados em planos Claro.</span>
+      <span>Prototipo front-end</span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
