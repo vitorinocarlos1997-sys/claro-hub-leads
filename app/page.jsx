@@ -2,21 +2,15 @@
 
 import { useMemo, useState } from "react";
 import {
-  Activity,
   ArrowRight,
   BadgeCheck,
-  Bolt,
-  Bot,
   CheckCircle2,
   ChevronRight,
-  Gauge,
-  Headphones,
   Home,
   MapPin,
   MessageCircle,
   Phone,
   Router,
-  Satellite,
   Search,
   ShieldCheck,
   Smartphone,
@@ -131,7 +125,6 @@ export default function ClaroTechLeads() {
         </a>
         <nav>
           <a href="#planos">Planos</a>
-          <a href="#atendimento">Atendimento</a>
         </nav>
         <a className="top-cta" href="#consulta"><Search size={16} />Consultar CEP</a>
       </header>
@@ -177,13 +170,6 @@ export default function ClaroTechLeads() {
         <div><Tv size={32} /><strong>TV</strong><span>canais ao vivo</span></div>
         <b>+</b>
         <div><Smartphone size={32} /><strong>Chip</strong><span>internet e WhatsApp</span></div>
-      </section>
-
-      <section className="kpi-band">
-        <Metric icon={Activity} value="2 min" label="tempo medio de cadastro" />
-        <Metric icon={Satellite} value="CEP" label="base para cobertura" />
-        <Metric icon={Headphones} value="1:1" label="atendimento consultivo" />
-        <Metric icon={Bot} value="Auto" label="mensagem padronizada" />
       </section>
 
       <section id="planos" className="plans">
@@ -236,12 +222,6 @@ export default function ClaroTechLeads() {
         </form>
       </section>
 
-      <section id="atendimento" className="workflow">
-        <WorkflowStep n="01" title="Cliente informa CEP" text="Dados essenciais entram pelo formulario." />
-        <WorkflowStep n="02" title="Lead e qualificado" text="Score visual ajuda a priorizar o atendimento." />
-        <WorkflowStep n="03" title="Consultor recebe no WhatsApp" text="Mensagem sai padronizada e pronta para acao." />
-      </section>
-
       <footer style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'center', textAlign: 'center', padding: '28px clamp(20px,6vw,92px)', color: 'rgba(255,255,255,0.62)', borderTop: '1px solid var(--line)', background: '#060000', fontSize: '13px' }}>
         <p style={{ margin: 0 }}>Claro Hub - Experiência demonstrativa em Next/React</p>
         <small style={{ color: 'rgba(255,255,255,0.35)', fontSize: '11px', maxWidth: '700px', lineHeight: '1.4' }}>
@@ -262,10 +242,6 @@ export default function ClaroTechLeads() {
   );
 }
 
-function Metric({ icon: Icon, value, label }) {
-  return <article className="metric"><Icon size={22} /><strong>{value}</strong><span>{label}</span></article>;
-}
-
 function PlanCard({ plano }) {
   const Icon = plano.icon;
   return (
@@ -279,8 +255,4 @@ function PlanCard({ plano }) {
       <a href="#consulta">Consultar <ChevronRight size={16} /></a>
     </article>
   );
-}
-
-function WorkflowStep({ n, title, text }) {
-  return <article><span>{n}</span><h3>{title}</h3><p>{text}</p></article>;
 }
