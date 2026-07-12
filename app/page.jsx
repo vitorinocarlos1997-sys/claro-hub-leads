@@ -36,14 +36,6 @@ const planos = [
 
 const streamings = ["Netflix", "HBO", "Disney+", "globoplay", "prime video", "Apple TV", "Alexa"];
 
-const cobertura = [
-  ["Sao Paulo", 92],
-  ["Guarulhos", 86],
-  ["Santo Andre", 78],
-  ["Campinas", 74],
-  ["Osasco", 69]
-];
-
 function onlyDigits(value) {
   return String(value || "").replace(/\D/g, "");
 }
@@ -139,7 +131,6 @@ export default function ClaroTechLeads() {
         </a>
         <nav>
           <a href="#planos">Planos</a>
-          <a href="#cobertura">Cobertura</a>
           <a href="#atendimento">Atendimento</a>
         </nav>
         <a className="top-cta" href="#consulta"><Search size={16} />Consultar CEP</a>
@@ -243,23 +234,6 @@ export default function ClaroTechLeads() {
           </button>
           {statusMensagem ? <p className="fine-print">{statusMensagem}</p> : null}
         </form>
-      </section>
-
-      <section id="cobertura" className="coverage-section">
-        <div className="section-title">
-          <p className="eyebrow">Inteligencia comercial</p>
-          <h2>Visão de cobertura para priorizar atendimento.</h2>
-        </div>
-        <div className="coverage-grid">
-          <div className="coverage-map">
-            {cobertura.map(([cidade, pct]) => <div className="coverage-row" key={cidade}><span>{cidade}</span><div><i style={{ width: `${pct}%` }} /></div><b>{pct}%</b></div>)}
-          </div>
-          <div className="insight-card">
-            <Bolt size={30} />
-            <h3>Proxima camada</h3>
-            <p>Conectar a base real de viabilidade, gravar historico de leads e criar fila de atendimento por consultor.</p>
-          </div>
-        </div>
       </section>
 
       <section id="atendimento" className="workflow">
